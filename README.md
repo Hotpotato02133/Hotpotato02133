@@ -47,6 +47,7 @@
       <p>
         <kbd>React</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>Clerk</kbd> <kbd>Supabase</kbd>
       </p>
+      <p><a href="https://zion-shop-pearl.vercel.app/">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Hotpotato02133/DocTrace">DocTrace</a></h3>
