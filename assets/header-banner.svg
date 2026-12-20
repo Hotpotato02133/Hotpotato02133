@@ -1,62 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Efraim James (@Hotpotato02133) — Fullstack &amp; Frontend Web Developer and UI/UX Designer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" role="img" aria-label="Efraim James (@Hotpotato02133) — Fullstack &amp; Frontend Web Developer and UI/UX Designer">
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#121212"/>
-      <stop offset="100%" stop-color="#161616"/>
+    <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111111"/>
+      <stop offset="55%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#171717"/>
     </linearGradient>
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="top-beam" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#1DB954"/>
-      <stop offset="65%" stop-color="#1DB954" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#1DB954" stop-opacity="0.25"/>
       <stop offset="100%" stop-color="#FF8C43"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E1E1E" stroke-width="1"/>
+    <radialGradient id="green-glow" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#1DB954" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1DB954" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orange-glow" cx="88%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#FF8C43" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FF8C43" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#262626"/>
     </pattern>
   </defs>
 
-  <!-- Outer Card Surface -->
-  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#bg-grad)" stroke="#262626" stroke-width="1.5"/>
-  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#grid)" opacity="0.7"/>
+  <!-- Base Card -->
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#hero-bg)" stroke="#262626" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#dot-grid)" opacity="0.65"/>
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#green-glow)"/>
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#orange-glow)"/>
 
-  <!-- Top Accent Bar -->
-  <rect x="28" y="24" width="110" height="3" rx="1.5" fill="url(#accent-line)"/>
+  <!-- Top Accent Beam -->
+  <rect x="28" y="1" width="240" height="2.5" rx="1.25" fill="url(#top-beam)"/>
 
-  <!-- Right-side Geometric / Terminal Motif -->
-  <g transform="translate(650, 34)" opacity="0.95">
-    <rect x="0" y="0" width="214" height="152" rx="10" fill="#141414" stroke="#282828" stroke-width="1.2"/>
-    <!-- Window Dots -->
-    <circle cx="18" cy="18" r="4" fill="#FF8C43"/>
-    <circle cx="32" cy="18" r="4" fill="#3A3A3A"/>
-    <circle cx="46" cy="18" r="4" fill="#1DB954"/>
-    <line x1="0" y1="34" x2="214" y2="34" stroke="#242424" stroke-width="1"/>
+  <!-- Top Bar: Monogram + Live 2027 Status -->
+  <g transform="translate(32, 24)">
+    <!-- Monogram Badge -->
+    <rect x="0" y="0" width="82" height="26" rx="6" fill="#1A1A1A" stroke="#2B2B2B" stroke-width="1"/>
+    <rect x="8" y="8" width="10" height="10" rx="2.5" fill="#1DB954"/>
+    <text x="25" y="17" fill="#E5E5E5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">EJ // 27</text>
 
-    <!-- Terminal Lines -->
-    <text x="16" y="58" fill="#1DB954" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">$ whoami</text>
-    <text x="16" y="77" fill="#E5E5E5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">efraim-james</text>
+    <!-- Handle -->
+    <text x="96" y="17" fill="#737373" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">@Hotpotato02133</text>
 
-    <text x="16" y="102" fill="#1DB954" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">$ focus --mode</text>
-    <text x="16" y="121" fill="#A3A3A3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">fullstack · ui/ux · systems</text>
-
-    <rect x="16" y="133" width="8" height="2" rx="1" fill="#FF8C43"/>
+    <!-- Availability Pill -->
+    <g transform="translate(596, 0)">
+      <rect x="0" y="0" width="240" height="26" rx="13" fill="#16241B" stroke="#1DB954" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="15" cy="13" r="3.8" fill="#1DB954">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="17" fill="#C9F2D7" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Open to Remote Roles · 2027</text>
+    </g>
   </g>
 
-  <!-- Main Identity Copy -->
-  <text x="36" y="74" fill="#F5F5F5" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Efraim James</text>
+  <!-- Left Column: Identity & Positioning -->
+  <text x="32" y="104" fill="#FAFAFA" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.9">Efraim James</text>
 
-  <!-- Handle Pill -->
-  <rect x="262" y="49" width="134" height="26" rx="13" fill="#1A2920" stroke="#1DB954" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="329" y="66" text-anchor="middle" fill="#1DB954" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">@Hotpotato02133</text>
+  <text x="32" y="136" fill="#D4D4D4" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500">Fullstack &amp; Frontend Web Developer  <tspan fill="#FF8C43">·</tspan>  UI/UX Designer</text>
 
-  <!-- Role -->
-  <text x="36" y="110" fill="#D4D4D4" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Fullstack &amp; Frontend Web Developer  |  UI/UX Designer</text>
+  <text x="32" y="168" fill="#9CA3AF" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Crafting resilient multi-tenant SaaS, AI document workflows,</text>
+  <text x="32" y="187" fill="#9CA3AF" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">and high-contrast interfaces built for speed and clarity.</text>
 
-  <!-- Tagline -->
-  <text x="36" y="142" fill="#9CA3AF" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Designing crisp interfaces and resilient multi-tenant web systems.</text>
+  <!-- Location Footer Pill -->
+  <g transform="translate(32, 210)">
+    <rect x="0" y="0" width="234" height="26" rx="6" fill="#181818" stroke="#262626" stroke-width="1"/>
+    <text x="12" y="17" fill="#A3A3A3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Zamboanga City, PH  ·  UTC+8</text>
+  </g>
 
-  <!-- Location & Availability Pill -->
-  <g transform="translate(36, 166)">
-    <rect x="0" y="0" width="372" height="28" rx="6" fill="#181818" stroke="#262626" stroke-width="1"/>
-    <circle cx="15" cy="14" r="4" fill="#1DB954"/>
-    <text x="27" y="18.5" fill="#D4D4D4" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Zamboanga City, PH  ·  Open to Remote Engineering Roles</text>
+  <!-- Right Column: 2027 Bento Mini-Cards -->
+  <!-- Card 1: Engineering Focus -->
+  <g transform="translate(544, 68)">
+    <rect x="0" y="0" width="324" height="104" rx="10" fill="#161616" stroke="#282828" stroke-width="1"/>
+    <text x="16" y="23" fill="#FF8C43" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">ENGINEERING FOCUS</text>
+    <line x1="16" y1="33" x2="308" y2="33" stroke="#242424" stroke-width="1"/>
+
+    <text x="16" y="53" fill="#1DB954" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">01</text>
+    <text x="38" y="53" fill="#E5E5E5" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Multi-Tenant SaaS &amp; Atomic Locks</text>
+
+    <text x="16" y="73" fill="#1DB954" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">02</text>
+    <text x="38" y="73" fill="#E5E5E5" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Document OCR &amp; RAG Pipelines</text>
+
+    <text x="16" y="93" fill="#1DB954" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">03</text>
+    <text x="38" y="93" fill="#E5E5E5" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Design Systems &amp; Interactive UI</text>
+  </g>
+
+  <!-- Card 2: Active Stack Pulse -->
+  <g transform="translate(544, 182)">
+    <rect x="0" y="0" width="324" height="54" rx="10" fill="#161616" stroke="#282828" stroke-width="1"/>
+    <text x="16" y="21" fill="#737373" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">PRIMARY SHIP STACK</text>
+    <text x="16" y="40" fill="#E5E5E5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Next.js <tspan fill="#525252">/</tspan> NestJS <tspan fill="#525252">/</tspan> PostgreSQL <tspan fill="#525252">/</tspan> Redis</text>
   </g>
 </svg>
